@@ -138,5 +138,62 @@ IN | p_created_by | INT | ID of the user creating the question
 </li>
 </ul>
 
+<h2>🔧 Stored Procedure: <code inline="">usp_create_topic</code></h2>
+<p>Creates a new quiz topic and returns the generated topic ID.</p>
+<h3>✅ Syntax</h3>
+<pre><code class="language-sql">CALL usp_create_topic(
+    IN p_name VARCHAR(512),
+    IN p_created_by INT,
+    OUT p_topic_id INT
+);
+</code></pre>
+<hr>
+<h3>📥 Parameters</h3>
+
+Mode | Name | Type | Description
+-- | -- | -- | --
+IN | p_name | VARCHAR(512) | Name of the new topic
+IN | p_created_by | INT | ID of the user creating the topic
+OUT | p_topic_id | INT | Output parameter to return the new topic ID
+
+<h3>📌 Description</h3>
+<p>This procedure:</p>
+<ul>
+<li>
+<p>Inserts a new record into the <code inline="">tblTopic</code> table.</p>
+</li>
+<li>
+<p>Ensures the topic name is stored along with the creator’s ID and timestamp.</p>
+</li>
+<li>
+<p>Sets the <code inline="">p_topic_id</code> output variable with the newly created ID.</p>
+</li>
+<li>
+<p>Any errors during execution are logged using <code inline="">usp_log_error</code>.</p>
+</li>
+</ul>
+<h3>💡 Example Usage</h3>
+<pre><code class="language-sql">-- Declare a variable to hold the returned ID
+SET @topic_id = 0;
+
+-- Call the procedure
+CALL usp_create_topic('Database Fundamentals', 1, @topic_id);
+
+-- View the new topic ID
+SELECT @topic_id;
+</code></pre>
+<h3>⚠️ Notes</h3>
+<ul>
+<li>
+<p><code inline="">p_name</code> should be unique or meaningful for users.</p>
+</li>
+<li>
+<p><code inline="">p_created_by</code> must be a valid user ID.</p>
+</li>
+<li>
+<p>You must define and use a session variable (like <code inline="">@topic_id</code>) to capture the OUT value.</p>
+</li>
+</ul>
+
 </body>
 </html>
