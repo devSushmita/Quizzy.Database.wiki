@@ -1,7 +1,3 @@
-# 🚀 Getting Started
-
-This guide helps you quickly set up the **Quizzy** database using the provided scripts and tools.
-
 ## ✅ Prerequisites
 
 Before you begin, make sure you have the following:
