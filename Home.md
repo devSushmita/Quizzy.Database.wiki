@@ -41,15 +41,15 @@ A PowerShell script for automated setup - runs all SQL scripts in correct order 
 
 Page | Description
 -- | --
-Getting Started | How to set up the database using the scripts or PowerShell
-Database Schema | Overview of the schema and ER diagram
-Data Dictionary | Column-level documentation for each table
-Stored Procedures | List and usage of all stored procedures
-Functions & Events | Utility functions and event-based operations
-Migrations & Versioning | How to manage schema evolution
-Sample Queries | Useful queries for developers and testers
-Design Decisions | Key architectural choices and performance considerations
-Contributing | Guidelines for contributing schema changes
+[Getting Started](https://github.com/devSushmita/Quizzy.Database/wiki/Getting-Started) | How to set up the database using the scripts or PowerShell
+[Database Schema](https://github.com/devSushmita/Quizzy.Database/wiki/Database-Schema) | Overview of the schema and ER diagram
+[Data Dictionary]() | Column-level documentation for each table
+[Stored Procedures]() | List and usage of all stored procedures
+[Functions & Events]() | Utility functions and event-based operations
+[Migrations & Versioning]() | How to manage schema evolution
+[Sample Queries]() | Useful queries for developers and testers
+[Design Decisions]() | Key architectural choices and performance considerations
+[Contributing]() | Guidelines for contributing schema changes
 
 
 <hr>
