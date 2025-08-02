@@ -406,5 +406,32 @@ IN | p_user_id | INT | ID of the user to retrieve
 </li>
 </ul>
 
+<h2>🔧 Stored Procedure: <code inline="">usp_log_error</code></h2>
+<p>Logs an error event into the error tracking table for debugging and audit purposes.</p>
+<h3>✅ Syntax</h3>
+<pre><code class="language-sql">CALL usp_log_error(
+    IN p_error_code INT,
+    IN p_error_message VARCHAR(255),
+    IN p_context VARCHAR(255)
+);
+</code></pre>
+<h3>📥 Parameters</h3>
+
+Mode | Name | Type | Description
+-- | -- | -- | --
+IN | p_error_code | INT | Numeric code representing the type of error
+IN | p_error_message | VARCHAR(255) | Error message or exception text
+IN | p_context | VARCHAR(255) | Context or source of the error (e.g., procedure name, operation)
+
+<h3>⚠️ Notes</h3>
+<ul>
+<li>
+<p>Ensure the <code inline="">tblErrorLog</code> table exists and has the necessary columns (<code inline="">error_code</code>, <code inline="">error_message</code>, <code inline="">context</code>, <code inline="">logged_at</code>).</p>
+</li>
+<li>
+<p>This should be called from inside <code inline="">CATCH</code> blocks or <code inline="">DECLARE HANDLER</code> sections in other procedures.</p>
+</li>
+</ul>
+
 </body>
 </html>
