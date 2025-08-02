@@ -433,5 +433,35 @@ IN | p_context | VARCHAR(255) | Context or source of the error (e.g., procedure 
 </li>
 </ul>
 
+<h2>🔧 Stored Procedure: <code inline="">usp_register_user</code></h2>
+<p>Registers a new user into the system by inserting their basic details into the user table.</p>
+<h3>✅ Syntax</h3>
+<pre><code class="language-sql">CALL usp_register_user(
+    IN p_full_name VARCHAR(100),
+    IN p_email VARCHAR(100),
+    IN p_password VARCHAR(255)
+);
+</code></pre>
+<h3>📥 Parameters</h3>
+
+Mode | Name | Type | Description
+-- | -- | -- | --
+IN | p_full_name | VARCHAR(100) | Full name of the user
+IN | p_email | VARCHAR(100) | Email address (must be unique)
+IN | p_password | VARCHAR(255) | Hashed password for secure storage
+
+<h3>⚠️ Notes</h3>
+<ul>
+<li>
+<p>Duplicate email addresses may result in an error unless handled gracefully.</p>
+</li>
+<li>
+<p>You can pair this procedure with <code inline="">usp_log_error</code> for robust error tracking.</p>
+</li>
+<li>
+<p>Consider validating email format and password strength before calling this SP.</p>
+</li>
+</ul>
+
 </body>
 </html>
