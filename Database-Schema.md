@@ -98,9 +98,8 @@ tblErrorLogs | Logs database/procedure errors for auditing
 </ul>
 <h2>🖼️ ER Diagram</h2>
 <blockquote>
-<p><img src="https://drive.google.com/file/d/1i8vPC7MuINe_ydtlvMa81NSljuR7-HWb/view?usp=sharing" alt="Quizzy ER Diagram"><br>
-<em>This diagram shows how entities relate to one another.</em><br>
-<em>(You can replace this with the actual image file in your wiki repo.)</em></p>
+<p><img src="https://drive.google.com/uc?export=view&id=1i8vPC7MuINe_ydtlvMa81NSljuR7-HWb" alt="Quizzy ER Diagram"><br>
+<em>This diagram shows how entities relate to one another.</em><br></p>
 </blockquote>
 <h2>📎 Notes</h2>
 <ul>
