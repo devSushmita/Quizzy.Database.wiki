@@ -144,4 +144,4 @@ The repository includes:
 
 ## 🧩 Related Components
 
-> **Quizzy.Database** is one part of the Quizzy system. It is designed to integrate smoothly with future service layers and frontends.
+> **Quizzy.Database** is one part of the Quizzy system. It is designed to integrate smoothly with **Quizzy.API** and other future service layers and microservices.
