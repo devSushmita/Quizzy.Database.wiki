@@ -98,7 +98,7 @@ tblErrorLogs | Logs database/procedure errors for auditing
 </ul>
 <h2>🖼️ ER Diagram</h2>
 <blockquote>
-<p><img src="https://chatgpt.com/assets/Quizzy-ERD.jpeg" alt="Quizzy ER Diagram"><br>
+<p><img src="https://drive.google.com/file/d/1i8vPC7MuINe_ydtlvMa81NSljuR7-HWb/view?usp=sharing" alt="Quizzy ER Diagram"><br>
 <em>This diagram shows how entities relate to one another.</em><br>
 <em>(You can replace this with the actual image file in your wiki repo.)</em></p>
 </blockquote>
