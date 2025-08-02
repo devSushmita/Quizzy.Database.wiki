@@ -1,7 +1,5 @@
 <html>
 <body>
-<h1>🗂️ Database Schema</h1>
-<p>This page gives an overview of the database structure and relationships used in the <strong>Quizzy</strong> system.</p>
 <h2>📘 Schema Overview</h2>
 <p>The schema is designed to handle:</p>
 <ul>
