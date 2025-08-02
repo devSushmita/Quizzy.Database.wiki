@@ -52,7 +52,6 @@ This will create all required:
 * Tables
 * Constraints
 * Indexes
-* Triggers
 * Procedures
 * Functions
 * Events
