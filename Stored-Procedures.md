@@ -241,5 +241,31 @@ IN | p_deleted_by | INT | ID of the user performing the deletion
 </li>
 </ul>
 
+<h2>🔧 Stored Procedure: <code inline="">usp_get_leaderboard</code></h2>
+<p>Fetches the leaderboard for a specific quiz, showing top scorers in descending order.</p>
+<h3>✅ Syntax</h3>
+<pre><code class="language-sql">CALL usp_get_leaderboard(
+    IN p_quiz_id INT
+);
+</code></pre>
+<h3>📥 Parameters</h3>
+
+Mode | Name | Type | Description
+-- | -- | -- | --
+IN | p_quiz_id | INT | ID of the quiz to get leaderboard for
+
+<h3>⚠️ Notes</h3>
+<ul>
+<li>
+<p><code inline="">p_quiz_id</code> must reference an existing quiz in <code inline="">tblQuiz</code>.</p>
+</li>
+<li>
+<p>Tied scores are sorted by the earliest submission time.</p>
+</li>
+<li>
+<p>Useful for frontend leaderboard components or competition ranking.</p>
+</li>
+</ul>
+
 </body>
 </html>
