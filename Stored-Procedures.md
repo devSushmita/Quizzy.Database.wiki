@@ -147,7 +147,6 @@ IN | p_created_by | INT | ID of the user creating the question
     OUT p_topic_id INT
 );
 </code></pre>
-<hr>
 <h3>📥 Parameters</h3>
 
 Mode | Name | Type | Description
