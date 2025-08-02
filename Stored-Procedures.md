@@ -194,5 +194,52 @@ SELECT @topic_id;
 </li>
 </ul>
 
+<h2>🔧 Stored Procedure: <code inline="">usp_delete_quiz</code></h2>
+<p>Marks a quiz as deleted by updating its status and audit fields.</p>
+<h3>✅ Syntax</h3>
+<pre><code class="language-sql">CALL usp_delete_quiz(
+    IN p_quiz_id INT,
+    IN p_deleted_by INT
+);
+</code></pre>
+<h3>📥 Parameters</h3>
+
+Mode | Name | Type | Description
+-- | -- | -- | --
+IN | p_quiz_id | INT | ID of the quiz to be deleted
+IN | p_deleted_by | INT | ID of the user performing the deletion
+
+<h3>📌 Description</h3>
+<p>This procedure:</p>
+<ul>
+<li>
+<p>Soft-deletes a quiz by updating its <code inline="">is_deleted</code> or similar flag in the <code inline="">tblQuiz</code> table.</p>
+</li>
+<li>
+<p>Records who deleted the quiz and when (via <code inline="">deleted_by</code> and <code inline="">deleted_at</code> fields).</p>
+</li>
+<li>
+<p>Validates whether the quiz exists before deletion.</p>
+</li>
+<li>
+<p>Logs errors using <code inline="">usp_log_error</code> if anything goes wrong.</p>
+</li>
+</ul>
+<h3>💡 Example Usage</h3>
+<pre><code class="language-sql">CALL usp_delete_quiz(5, 1); -- Delete quiz with ID 5 by user ID 1
+</code></pre>
+<h3>⚠️ Notes</h3>
+<ul>
+<li>
+<p>This is typically a <strong>soft delete</strong> — the quiz is marked as deleted, not removed from the database.</p>
+</li>
+<li>
+<p><code inline="">p_deleted_by</code> must be a valid user.</p>
+</li>
+<li>
+<p>Make sure front-end and reporting tools exclude soft-deleted quizzes.</p>
+</li>
+</ul>
+
 </body>
 </html>
