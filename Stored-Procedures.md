@@ -293,5 +293,31 @@ IN | p_ids | VARCHAR(1024) | Comma-separated list of question IDs
 </li>
 </ul>
 
+<h2>🔧 Stored Procedure: <code inline="">usp_get_quizzes</code></h2>
+<p>Fetches the list of quizzes under a specified topic.</p>
+<h3>✅ Syntax</h3>
+<pre><code class="language-sql">CALL usp_get_quizzes(
+    IN p_topic_id INT
+);
+</code></pre>
+<h3>📥 Parameters</h3>
+
+Mode | Name | Type | Description
+-- | -- | -- | --
+IN | p_topic_id | INT | ID of the topic to filter quizzes
+
+<h3>⚠️ Notes</h3>
+<ul>
+<li>
+<p><code inline="">p_topic_id</code> must exist in the <code inline="">tblTopic</code> table.</p>
+</li>
+<li>
+<p>Only active quizzes (not deleted or expired) are typically returned.</p>
+</li>
+<li>
+<p>Useful in topic-wise quiz navigation UIs or dropdowns.</p>
+</li>
+</ul>
+
 </body>
 </html>
