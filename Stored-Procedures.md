@@ -319,5 +319,58 @@ IN | p_topic_id | INT | ID of the topic to filter quizzes
 </li>
 </ul>
 
+<h2>🔧 Stored Procedure: <code inline="">usp_get_topics</code></h2>
+<p>Retrieves the list of all available quiz topics.</p>
+<h3>✅ Syntax</h3>
+<pre><code class="language-sql">CALL usp_get_topics();
+</code></pre>
+<h3>📥 Parameters</h3>
+<blockquote>
+<p>This procedure does <strong>not</strong> require any input parameters.</p>
+</blockquote>
+<h3>📌 Description</h3>
+<p>This procedure:</p>
+<ul>
+<li>
+<p>Fetches all active topics from the <code inline="">tblTopic</code> table.</p>
+</li>
+<li>
+<p>Typically used to populate topic dropdowns, filters, or navigation menus.</p>
+</li>
+<li>
+<p>Returns each topic’s ID, name, creator, and timestamps.</p>
+</li>
+</ul>
+<h3>💡 Example Usage</h3>
+<pre><code class="language-sql">CALL usp_get_topics(); -- Get list of all quiz topics
+</code></pre>
+<h3>🖥️ Sample Output (Expected Columns)</h3>
+
+topic_id | name | created_by | created_at
+-- | -- | -- | --
+1 | Databases | 1 | 2025-07-20 09:00:00
+2 | Java Programming | 2 | 2025-07-21 11:30:00
+
+<h3>⚠️ Notes</h3>
+<ul>
+<li>
+<p>Usually excludes soft-deleted topics, if applicable.</p>
+</li>
+<li>
+<p>Ideal for UI components such as:</p>
+<ul>
+<li>
+<p>Quiz creation forms</p>
+</li>
+<li>
+<p>Quiz filters by topic</p>
+</li>
+<li>
+<p>Analytics per topic</p>
+</li>
+</ul>
+</li>
+</ul>
+
 </body>
 </html>
