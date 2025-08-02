@@ -267,5 +267,31 @@ IN | p_quiz_id | INT | ID of the quiz to get leaderboard for
 </li>
 </ul>
 
+<h2>🔧 Stored Procedure: <code inline="">usp_get_questions</code></h2>
+<p>Retrieves the details of multiple questions by their IDs.</p>
+<h3>✅ Syntax</h3>
+<pre><code class="language-sql">CALL usp_get_questions(
+    IN p_ids VARCHAR(1024)
+);
+</code></pre>
+<h3>📥 Parameters</h3>
+
+Mode | Name | Type | Description
+-- | -- | -- | --
+IN | p_ids | VARCHAR(1024) | Comma-separated list of question IDs
+
+<h3>⚠️ Notes</h3>
+<ul>
+<li>
+<p><code inline="">p_ids</code> must contain valid numeric IDs separated by commas (<code inline="">e.g., '2,3,4'</code>).</p>
+</li>
+<li>
+<p>Empty or invalid IDs may result in an empty result set.</p>
+</li>
+<li>
+<p>This is typically used internally during quiz start or quiz submission.</p>
+</li>
+</ul>
+
 </body>
 </html>
