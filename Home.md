@@ -1,6 +1,5 @@
 <html>
 <body>
-<h2>🧠 Quizzy.Database - Developer Wiki</h2>
 <p>Welcome to the official developer documentation for <strong>Quizzy.Database</strong>, the core MySQL database powering the <a href="https://github.com/devSushmita">Quizzy</a> quiz platform.</p>
 <p>This repository provides a modular and production-ready database schema that supports user management, quiz creation, topic management, quiz attempts, scoring, and auditing - all driven by robust SQL components and automation scripts.</p>
 <h2>📦 What's in This Repository?</h2>
