@@ -61,5 +61,82 @@ IN | p_total_questions | INT | Total number of questions in the quiz
 </li>
 </ul>
 
+<h2>🔧 Stored Procedure: <code inline="">usp_create_question</code></h2>
+<p>Adds a new multiple-choice question under a specified topic, along with its options and correct answer.</p>
+<h3>✅ Syntax</h3>
+<pre><code class="language-sql">CALL usp_create_question(
+    IN p_title VARCHAR(512),
+    IN p_level TINYINT,
+    IN p_marks INT,
+    IN p_topic_id INT,
+    IN p_option1 VARCHAR(512),
+    IN p_option2 VARCHAR(512),
+    IN p_option3 VARCHAR(512),
+    IN p_option4 VARCHAR(512),
+    IN p_correct_option TINYINT,
+    IN p_created_by INT
+);
+</code></pre>
+<h3>📥 Parameters</h3>
+
+Mode | Name | Type | Description
+-- | -- | -- | --
+IN | p_title | VARCHAR(512) | Question text
+IN | p_level | TINYINT | Difficulty level (e.g., 1 = Easy, 2 = Medium)
+IN | p_marks | INT | Marks assigned for correct answer
+IN | p_topic_id | INT | ID of the topic this question belongs to
+IN | p_option1 | VARCHAR(512) | First answer option
+IN | p_option2 | VARCHAR(512) | Second answer option
+IN | p_option3 | VARCHAR(512) | Third answer option
+IN | p_option4 | VARCHAR(512) | Fourth answer option
+IN | p_correct_option | TINYINT | Correct option number (1 to 4)
+IN | p_created_by | INT | ID of the user creating the question
+
+<h3>📌 Description</h3>
+<p>This procedure:</p>
+<ul>
+<li>
+<p>Inserts a new question into the <code inline="">tblQuestion</code> table.</p>
+</li>
+<li>
+<p>Validates all inputs before insertion.</p>
+</li>
+<li>
+<p>Automatically handles question creation metadata.</p>
+</li>
+<li>
+<p>Errors during execution are logged using <code inline="">usp_log_error</code>.</p>
+</li>
+</ul>
+<h3>💡 Example Usage</h3>
+<pre><code class="language-sql">CALL usp_create_question(
+    'What does SQL stand for?',
+    1,
+    5,
+    2, -- topic_id
+    'Structured Query Language',
+    'Simple Quick Language',
+    'Statement Query Level',
+    'None of the above',
+    1, -- correct_option
+    1  -- created_by
+);
+</code></pre>
+<h3>⚠️ Notes</h3>
+<ul>
+<li>
+<p><code inline="">p_correct_option</code> must be an integer between <strong>1</strong> and <strong>4</strong>.</p>
+</li>
+<li>
+<p><code inline="">p_topic_id</code> must reference an existing topic in <code inline="">tblTopic</code>.</p>
+</li>
+<li>
+<p>Text for all options should be meaningful and non-null.</p>
+</li>
+<li>
+<p><code inline="">p_created_by</code> should be a valid user ID.</p>
+</li>
+</ul>
+
 </body>
 </html>
