@@ -1,7 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Here’s a clean and professional <strong>Home page</strong> content you can use for your GitHub Wiki’s landing page for the <code inline="">Quizzy.Database</code> project:</p>
-<hr>
 <h2>🧠 Quizzy.Database - Developer Wiki</h2>
 <p>Welcome to the developer documentation for <strong>Quizzy.Database</strong>, the core MySQL schema powering the <a href="https://github.com/devSushmita">Quizzy</a> online quiz platform.</p>
 <p>This project provides a scalable, modular, and well-documented database backend that supports the complete lifecycle of a quiz system—including user registration, quiz creation, topic management, quiz attempts, scoring, and auditing.</p>
