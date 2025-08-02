@@ -372,5 +372,39 @@ topic_id | name | created_by | created_at
 </li>
 </ul>
 
+<h2>🔧 Stored Procedure: <code inline="">usp_get_user</code></h2>
+<p>Fetches the profile details of a specific user by their ID.</p>
+<h3>✅ Syntax</h3>
+<pre><code class="language-sql">CALL usp_get_user(
+    IN p_user_id INT
+);
+</code></pre>
+<h3>📥 Parameters</h3>
+
+Mode | Name | Type | Description
+-- | -- | -- | --
+IN | p_user_id | INT | ID of the user to retrieve
+
+<h3>⚠️ Notes</h3>
+<ul>
+<li>
+<p><code inline="">p_user_id</code> must refer to an existing user in <code inline="">tblUser</code>.</p>
+</li>
+<li>
+<p>Sensitive information like password hashes is <strong>not</strong> returned.</p>
+</li>
+<li>
+<p>Useful for:</p>
+<ul>
+<li>
+<p>Displaying user profile data</p>
+</li>
+<li>
+<p>Admin viewing/editing user accounts</p>
+</li>
+</ul>
+</li>
+</ul>
+
 </body>
 </html>
